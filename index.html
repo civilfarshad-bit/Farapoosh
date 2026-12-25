@@ -1,0 +1,1833 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>فراپوش (farapoosh.ir) | پخش عمده پوشاک زنانه مستقیم از تولیدی</title>
+  <meta name="description" content="فراپوش (پخش پوشاک فرشاد) - بالای ۲۵ سال سابقه پخش عمده پوشاک زنانه مستقیم از تولیدی در بازار مسگرها تهران. خرید عمده زیرسارافون، بافت، تیشرت، تاپ و شلوارک، لگ، کراپ، بلوز، هودی، تونیک، تریکو و وست." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8f9fa;
+      --surface-2: #f1f3f5;
+      --text: #1a1d21;
+      --muted: #5c6470;
+      --border: #e5e8ec;
+      --primary: #111827;
+      --primary-hover: #273244;
+      --accent: #b45309;
+      --accent-soft: #fef3c7;
+      --telegram: #0088cc;
+      --telegram-hover: #0072ab;
+      --success: #0f766e;
+      --danger: #dc2626;
+      --radius: 14px;
+      --shadow: 0 6px 24px rgba(17, 24, 39, 0.06);
+      --shadow-sm: 0 2px 10px rgba(17, 24, 39, 0.04);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    .ltr { direction: ltr; unicode-bidi: embed; display: inline-block; }
+
+    /* Top Bar */
+    .topbar {
+      background: #111827;
+      color: #f9fafb;
+      font-size: 13px;
+      padding: 8px 0;
+    }
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .topbar-left, .topbar-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+    .topbar a {
+      color: #f9fafb;
+      opacity: 0.92;
+      transition: opacity 0.2s;
+    }
+    .topbar a:hover { opacity: 1; text-decoration: underline; }
+    .domain-pill {
+      background: rgba(255,255,255,0.14);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.03);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-box {
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2px 4px;
+      border-radius: 10px;
+    }
+    .logo-box img {
+      height: var(--logo-h, 54px);
+      width: auto;
+      object-fit: contain;
+    }
+    .brand-text h1 {
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--primary);
+    }
+    .brand-text .sub {
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .brand-domain {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--primary); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-telegram {
+      background: var(--telegram);
+      color: #ffffff;
+    }
+    .btn-telegram:hover { background: var(--telegram-hover); }
+    .btn-outline {
+      background: #ffffff;
+      color: var(--primary);
+      border-color: var(--border);
+    }
+    .btn-outline:hover { background: var(--surface); border-color: #cbd5e1; }
+    .btn-accent {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-accent:hover { background: #92400e; }
+    .btn-danger {
+      background: var(--danger);
+      color: #ffffff;
+    }
+    .btn-danger:hover { background: #b91c1c; }
+    .btn-sm { padding: 6px 12px; font-size: 12.5px; border-radius: 8px; }
+
+    /* Hero */
+    .hero {
+      background: #ffffff;
+      padding: 36px 0 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-soft);
+      color: #92400e;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .hero h2 {
+      font-size: clamp(24px, 3.6vw, 36px);
+      font-weight: 900;
+      line-height: 1.35;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+    .hero p {
+      font-size: 15.5px;
+      color: var(--muted);
+      margin-bottom: 20px;
+      max-width: 650px;
+    }
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .hero-contact-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 13.5px;
+      color: var(--muted);
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+    }
+    .hero-contact-strip a {
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+    .hero-card-title {
+      font-size: 15px;
+      font-weight: 800;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .info-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      font-size: 13.5px;
+    }
+    .info-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: #ffffff;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .info-list .icon { font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+    .info-list strong { display: block; font-size: 12px; color: var(--muted); font-weight: 600; }
+
+    /* Stats */
+    .stats-section {
+      padding: 26px 0;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+    .stat-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 16px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+    .stat-value {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .stat-label {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .stat-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Section Headers */
+    section.block { padding: 42px 0; }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+    .section-head h3 {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--primary);
+    }
+    .section-head p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* Catalog Controls */
+    .catalog-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .search-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .search-input {
+      flex: 1;
+      min-width: 220px;
+      padding: 11px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 14px;
+      background: #ffffff;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .search-input:focus { border-color: var(--primary); }
+
+    .cat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .cat-pill {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+    .cat-pill:hover { border-color: var(--primary); }
+    .cat-pill.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+    .cat-pill.placeholder-cat {
+      border-style: dashed;
+      color: var(--muted);
+    }
+
+    /* Product Grid */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+      gap: 18px;
+    }
+    .product-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: var(--shadow-sm);
+    }
+    .product-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow);
+    }
+    .product-img-wrap {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      background: var(--surface);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .product-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .code-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(17, 24, 39, 0.86);
+      color: #ffffff;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      direction: ltr;
+    }
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--primary);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    .product-body {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+    .product-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--primary);
+      cursor: pointer;
+    }
+    .product-meta {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .product-price-row {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--surface-2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .price-val {
+      font-size: 15.5px;
+      font-weight: 900;
+      color: var(--success);
+    }
+    .product-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 46px 20px;
+      background: var(--surface);
+      border: 1px dashed #cbd5e1;
+      border-radius: var(--radius);
+      color: var(--muted);
+    }
+
+    /* Features / Why Us */
+    .features-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .feature-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .feature-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+    .feature-card h4 {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+    .feature-card p {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* About */
+    .about-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px;
+      display: grid;
+      grid-template-columns: 1.4fr 0.6fr;
+      gap: 24px;
+      align-items: center;
+      box-shadow: var(--shadow-sm);
+    }
+    .about-box p {
+      color: var(--muted);
+      font-size: 14.5px;
+      margin-top: 10px;
+      white-space: pre-line;
+    }
+    .about-highlight {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      text-align: center;
+    }
+    .about-highlight .big {
+      font-size: 32px;
+      font-weight: 900;
+      color: var(--accent);
+    }
+
+    /* Footer */
+    footer {
+      background: #111827;
+      color: #e5e7eb;
+      padding: 40px 0 22px;
+      margin-top: 24px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    .footer-logo-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #ffffff;
+      padding: 8px 14px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+    .footer-logo-wrap img {
+      height: 40px;
+      width: auto;
+      object-fit: contain;
+    }
+    footer h4 {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+    footer p, footer li {
+      font-size: 13.5px;
+      color: #d1d5db;
+      line-height: 1.85;
+    }
+    footer ul { list-style: none; }
+    footer a:hover { color: #ffffff; text-decoration: underline; }
+    .footer-bottom {
+      padding-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12.5px;
+      color: #9ca3af;
+    }
+
+    /* Floating Actions */
+    .floating-bar {
+      position: fixed;
+      bottom: 18px;
+      left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 45;
+    }
+    .fab {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 15px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+    }
+    .fab-tg { background: var(--telegram); }
+    .fab-call { background: var(--primary); }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, 0.62);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #ffffff;
+      width: 100%;
+      max-width: 780px;
+      max-height: 90vh;
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+    }
+    .modal-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #ffffff;
+    }
+    .modal-header h3 { font-size: 17px; font-weight: 800; }
+    .modal-close {
+      background: var(--surface-2);
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .modal-body {
+      padding: 20px;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    /* Product Detail Modal */
+    .detail-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    .detail-img {
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      aspect-ratio: 4/3;
+      overflow: hidden;
+    }
+    .detail-img img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* Admin Panel */
+    .admin-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+    .admin-tab {
+      padding: 8px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .admin-tab.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-bottom: 10px;
+    }
+    .form-group.full { grid-column: 1 / -1; }
+    .form-group label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .form-control {
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      font-size: 13.5px;
+      outline: none;
+    }
+    .form-control:focus { border-color: var(--primary); }
+
+    .admin-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .admin-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      flex-wrap: wrap;
+    }
+    .admin-item-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .admin-thumb {
+      width: 48px;
+      height: 48px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      background: #ffffff;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #111827;
+      color: #ffffff;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      z-index: 200;
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: all 0.25s;
+      max-width: 340px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 900px) {
+      .hero-grid, .about-box, .footer-grid, .detail-grid { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 540px) {
+      .form-grid { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: 1fr 1fr; }
+      .floating-bar { bottom: 12px; left: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="domain-pill ltr">farapoosh.ir</span>
+        <span id="topSlogan">فروش مستقیم از تولیدی، با بهترین قیمت بازار تهران</span>
+      </div>
+      <div class="topbar-right">
+        <a href="tel:09121549751">موبایل: <span class="ltr" id="topMobile">09121549751</span></a>
+        <a href="tel:02155585670">مغازه: <span class="ltr" id="topPhone">02155585670</span></a>
+        <a href="https://t.me/farapooshi" target="_blank" rel="noopener">تلگرام: <span class="ltr">@farapooshi</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <div class="logo-box" id="headerLogoBox"></div>
+        <div class="brand-text">
+          <h1>فراپوش <span style="font-size:14px; font-weight:700; color:var(--muted);">(پخش پوشاک فرشاد)</span></h1>
+          <div class="sub">
+            <span class="brand-domain ltr">farapoosh.ir</span>
+            <span>•</span>
+            <span>پخش عمده پوشاک زنانه بازار تهران</span>
+          </div>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#catalog">کاتالوگ محصولات</a>
+        <a href="#why-us">مزایای همکاری</a>
+        <a href="#about">درباره ما</a>
+        <a href="#contact">آدرس و تماس</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://t.me/farapooshi" target="_blank" rel="noopener" class="btn btn-telegram">
+          ✈️ کانال تلگرام <span class="ltr">@farapooshi</span>
+        </a>
+        <button class="btn btn-outline" id="openAdminBtn" type="button">⚙️ مدیریت سایت</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge" id="heroBadge">✨ بالای ۲۵ سال سابقه درخشان در بازار بزرگ تهران</div>
+        <h2 id="heroTitle">فروش مستقیم از تولیدی، با بهترین قیمت بازار تهران</h2>
+        <p id="heroDesc">
+          پخش پوشاک فرشاد (فراپوش) عرضه‌کننده مستقیم و بی‌واسطه انواع پوشاک زنانه چهارفصل به صورت عمده برای مغازه‌داران، مزون‌ها و آنلاین‌شاپ‌های سراسر کشور.
+        </p>
+        <div class="hero-cta">
+          <a href="#catalog" class="btn btn-primary">🛍️ مشاهده مدل‌ها و قیمت عمده</a>
+          <a href="https://t.me/farapooshi" target="_blank" rel="noopener" class="btn btn-telegram">✈️ عضویت و سفارش در تلگرام</a>
+          <a href="tel:09121549751" class="btn btn-outline">📞 تماس: <span class="ltr">09121549751</span></a>
+        </div>
+        <div class="hero-contact-strip">
+          <span>🌐 وب‌سایت: <strong class="ltr">farapoosh.ir</strong></span>
+          <span>☎️ تلفن مغازه: <a href="tel:02155585670" class="ltr">02155585670</a></span>
+          <span>✈️ تلگرام: <a href="https://t.me/farapooshi" target="_blank" rel="noopener" class="ltr">t.me/farapooshi</a></span>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-title">
+          <span>📍 اطلاعات پخش پوشاک فرشاد</span>
+          <span class="ltr" style="font-size:12px; color:var(--accent); font-weight:800;">farapoosh.ir</span>
+        </div>
+        <ul class="info-list">
+          <li>
+            <span class="icon">🗺️</span>
+            <div>
+              <strong>نشانی فروشگاه (خرید حضوری)</strong>
+              <span id="cardAddress">بازار مسگرها، روبروی مسجد هفت تن، پلاک ۶۴، پخش پوشاک فرشاد</span>
+            </div>
+          </li>
+          <li>
+            <span class="icon">🕒</span>
+            <div>
+              <strong>ساعات کاری</strong>
+              <span id="cardHours">شنبه تا چهارشنبه: ۸ تا ۱۸ | پنج‌شنبه: ۸ تا ۱۶</span>
+            </div>
+          </li>
+          <li>
+            <span class="icon">📞</span>
+            <div>
+              <strong>شماره‌های تماس و سفارش</strong>
+              <div>
+                موبایل: <a href="tel:09121549751" class="ltr" style="font-weight:800; color:var(--primary);">09121549751</a>
+                &nbsp;|&nbsp;
+                مغازه: <a href="tel:02155585670" class="ltr" style="font-weight:800; color:var(--primary);">02155585670</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats-section">
+    <div class="container stats-grid">
+      <div class="stat-card">
+        <div class="stat-value" id="statExpVal">بالای ۲۵ سال</div>
+        <div class="stat-label">سابقه فعالیت تخصصی</div>
+        <div class="stat-sub">اعتماد همکاران در بازار تهران</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">۱۰۰٪</div>
+        <div class="stat-label">مستقیم از تولیدی</div>
+        <div class="stat-sub">حذف واسطه و حاشیه سود بالا</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">سراسر ایران</div>
+        <div class="stat-label">ارسال روزانه بار</div>
+        <div class="stat-sub">باربری، تیپاکس، پست و پیک تهران</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value">چهارفصل</div>
+        <div class="stat-label">تنوع کامل پوشاک زنانه</div>
+        <div class="stat-sub">به‌روزرسانی مداوم مدل‌های جدید</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog -->
+  <section class="block" id="catalog">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h3>کاتالوگ محصولات عمده فراپوش</h3>
+          <p>روی هر مدل بزنید تا جزئیات را ببینید یا با یک کلیک کد محصول را برای سفارش در تلگرام کپی کنید.</p>
+        </div>
+        <div style="font-size:13px; color:var(--muted);" id="productCountText"></div>
+      </div>
+
+      <div class="catalog-controls">
+        <div class="search-row">
+          <input type="text" id="searchInput" class="search-input" placeholder="جستجو بر اساس نام مدل، کد محصول (مثلاً FP-101) یا دسته‌بندی..." />
+        </div>
+        <div class="cat-pills" id="categoryPills"></div>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Why Us -->
+  <section class="block features-section" id="why-us">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h3>چرا پخش پوشاک فرشاد (فراپوش)؟</h3>
+          <p>مزایای همکاری مستقیم برای مغازه‌داران، بوتیک‌ها و فروشگاه‌های آنلاین</p>
+        </div>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🏭</div>
+          <h4>قیمت واقعی تولیدی</h4>
+          <p>عرضه بی‌واسطه از خط تولید به دست همکار با قیمت رقابتی کف بازار مسگرها تهران.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🧵</div>
+          <h4>کیفیت دوخت و پارچه تضمینی</h4>
+          <p>استفاده از پارچه‌های درجه‌یک (تریکو، پنبه، بافت و...) با تن‌خور استاندارد و رنگ‌بندی پرفروش.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <h4>ارسال سریع به تمام شهرها</h4>
+          <p>بسته‌بندی ایمن و تحویل روزانه به باربری‌های معتبر، تیپاکس و ارسال سریع با پیک در تهران.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🤝</div>
+          <h4>خرید حضوری و غیرحضوری</h4>
+          <p>امکان مراجعه حضوری به بازار مسگرها یا ثبت سفارش آنلاین و سریع از طریق کانال تلگرام <span class="ltr">@farapooshi</span>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="block" id="about">
+    <div class="container">
+      <div class="about-box">
+        <div>
+          <h3 style="font-size:22px; font-weight:900;">درباره فراپوش (پخش پوشاک فرشاد)</h3>
+          <p id="aboutText">پخش پوشاک فرشاد با برند «فراپوش» (farapoosh.ir) با بالای ۲۵ سال سابقه فعالیت مستمر در قلب بازار پوشاک تهران (بازار مسگرها)، مرجع تخصصی تولید و پخش عمده پوشاک زنانه است. ما با حذف واسطه‌ها و تمرکز بر کیفیت پارچه، دوخت تمیز و قیمت‌گذاری منصفانه، همراه همیشگی مغازه‌داران و فروشگاه‌های سراسر کشور هستیم.</p>
+        </div>
+        <div class="about-highlight">
+          <div class="big" id="aboutExpBig">بالای ۲۵ سال</div>
+          <div style="font-weight:800; margin-top:4px;">تجربه، اعتبار و تعهد در بازار تهران</div>
+          <div style="font-size:12.5px; color:var(--muted); margin-top:8px;">بازار مسگرها، روبروی مسجد هفت تن، پلاک ۶۴</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo-wrap" id="footerLogoBox"></div>
+          <p>
+            پخش عمده پوشاک زنانه <strong>فراپوش (پخش پوشاک فرشاد)</strong> — فروش مستقیم از تولیدی با بالای ۲۵ سال سابقه در بازار تهران.
+          </p>
+          <p style="margin-top:8px;">وب‌سایت: <strong class="ltr">farapoosh.ir</strong></p>
+        </div>
+
+        <div>
+          <h4>اطلاعات تماس و سفارش</h4>
+          <ul>
+            <li>📞 موبایل: <a href="tel:09121549751" class="ltr" style="font-weight:700;">09121549751</a></li>
+            <li>☎️ تلفن مغازه: <a href="tel:02155585670" class="ltr" style="font-weight:700;">02155585670</a></li>
+            <li>✈️ کانال تلگرام: <a href="https://t.me/farapooshi" target="_blank" rel="noopener" class="ltr" style="font-weight:700;">t.me/farapooshi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>نشانی و ساعات کاری</h4>
+          <p id="footerAddress">تهران، بازار مسگرها، روبروی مسجد هفت تن، پلاک ۶۴، پخش پوشاک فرشاد</p>
+          <p style="margin-top:8px;" id="footerHours">شنبه تا چهارشنبه: ساعت ۸ تا ۱۸<br/>پنج‌شنبه: ساعت ۸ تا ۱۶</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© تمامی حقوق برای فروشگاه عمده پوشاک زنانه <strong>فراپوش (farapoosh.ir)</strong> محفوظ است.</span>
+        <span class="ltr">@farapooshi</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <div class="floating-bar">
+    <a href="https://t.me/farapooshi" target="_blank" rel="noopener" class="fab fab-tg">✈️ سفارش تلگرام</a>
+    <a href="tel:09121549751" class="fab fab-call">📞 <span class="ltr">09121549751</span></a>
+  </div>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="detailModal">
+    <div class="modal" style="max-width:680px;">
+      <div class="modal-header">
+        <h3 id="detailTitle">جزئیات محصول</h3>
+        <button class="modal-close" type="button" onclick="closeModal('detailModal')">✕</button>
+      </div>
+      <div class="modal-body" id="detailBody"></div>
+    </div>
+  </div>
+
+  <!-- Admin Modal -->
+  <div class="modal-backdrop" id="adminModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>⚙️ پنل مدیریت سایت فراپوش (بدون کدنویسی)</h3>
+        <button class="modal-close" type="button" onclick="closeModal('adminModal')">✕</button>
+      </div>
+      <div class="modal-body" id="adminBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const STORAGE_KEY = 'farapoosh_site_data_v1';
+
+    function makeSvgPlaceholder(title, bg = '#f3f4f6', accent = '#111827') {
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+        <rect width="600" height="450" fill="${bg}"/>
+        <rect x="24" y="24" width="552" height="402" rx="18" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+        <text x="300" y="195" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="34" font-weight="bold" fill="${accent}">FARAPOOSH</text>
+        <text x="300" y="245" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="24" font-weight="bold" fill="#b45309">${title}</text>
+        <text x="300" y="290" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="16" fill="#6b7280">farapoosh.ir • @farapooshi</text>
+      </svg>`;
+      return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    const DEFAULT_LOGO_SVG = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(
+      `<svg xmlns="http://www.w3.org/2000/svg" width="180" height="60" viewBox="0 0 180 60">
+        <rect width="180" height="60" rx="10" fill="#ffffff"/>
+        <circle cx="30" cy="30" r="22" fill="#111827"/>
+        <text x="30" y="37" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">F</text>
+        <text x="112" y="29" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="21" font-weight="bold" fill="#111827">فراپوش</text>
+        <text x="112" y="47" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="11" font-weight="bold" fill="#b45309">FARAPOOSH.IR</text>
+      </svg>`
+    );
+
+    const DEFAULT_DATA = {
+      password: '1234',
+      settings: {
+        logoData: '',
+        logoHeight: 54,
+        slogan: 'فروش مستقیم از تولیدی، با بهترین قیمت بازار تهران',
+        experience: 'بالای ۲۵ سال',
+        heroDesc: 'پخش پوشاک فرشاد (فراپوش) عرضه‌کننده مستقیم و بی‌واسطه انواع پوشاک زنانه چهارفصل به صورت عمده برای مغازه‌داران، مزون‌ها و آنلاین‌شاپ‌های سراسر کشور.',
+        aboutText: 'پخش پوشاک فرشاد با برند «فراپوش» (farapoosh.ir) با بالای ۲۵ سال سابقه فعالیت مستمر در قلب بازار پوشاک تهران (بازار مسگرها)، مرجع تخصصی تولید و پخش عمده پوشاک زنانه است. ما با حذف واسطه‌ها و تمرکز بر کیفیت پارچه، دوخت تمیز و قیمت‌گذاری منصفانه، همراه همیشگی مغازه‌داران و فروشگاه‌های سراسر کشور هستیم.',
+        address: 'بازار مسگرها، روبروی مسجد هفت تن، پلاک ۶۴، پخش پوشاک فرشاد',
+        hours: 'شنبه تا چهارشنبه: ۸ تا ۱۸ | پنج‌شنبه: ۸ تا ۱۶',
+        mobile: '09121549751',
+        phone: '02155585670',
+        telegram: 'farapooshi'
+      },
+      categories: [
+        'زیرسارافون',
+        'بافت',
+        'تیشرت',
+        'تاپ و شلوارک',
+        'لگ',
+        'کراپ',
+        'زنانه',
+        'بلوز',
+        'هودی',
+        'تونیک',
+        'تریکو',
+        'وست',
+        'جای خالی ۱',
+        'جای خالی ۲',
+        'جای خالی ۳'
+      ],
+      products: [
+        {
+          id: 'p1',
+          code: 'FP-101',
+          title: 'زیرسارافون نخی کشی آستین بلند',
+          category: 'زیرسارافون',
+          price: 'تماس بگیرید / استعلام عمده',
+          pack: 'جین ۱۲ عددی • ۶ رنگ پرفروش',
+          desc: 'پارچه ریون و ویسکوز درجه‌یک، تن‌خور عالی و بدون آبرفت. مناسب فروش چهارفصل.',
+          image: ''
+        },
+        {
+          id: 'p2',
+          code: 'FP-102',
+          title: 'بافت یقه اسکی زنانه پاییزه',
+          category: 'بافت',
+          price: 'تماس بگیرید / استعلام عمده',
+          pack: 'پک ۶ عددی • رنگ‌بندی کامل',
+          desc: 'بافت لطیف و گرم، فری‌سایز ۳۶ تا ۴۶، تولید مستقیم فراپوش.',
+          image: ''
+        },
+        {
+          id: 'p3',
+          code: 'FP-103',
+          title: 'تیشرت لانگ پنبه سوپر',
+          category: 'تیشرت',
+          price: 'تماس بگیرید / استعلام عمده',
+          pack: 'جین ۱۲ عددی • طرح‌های جدید',
+          desc: 'پارچه نخ پنبه خنک، چاپ ثابت و دوخت صنعتی تمیز.',
+          image: ''
+        },
+        {
+          id: 'p4',
+          code: 'FP-104',
+          title: 'ست تاپ و شلوارک خانگی راحتی',
+          category: 'تاپ و شلوارک',
+          price: 'تماس بگیرید / استعلام عمده',
+          pack: 'جین ۱۲ عددی • رنگ‌بندی شاد',
+          desc: 'خنک و سبک، بسیار پرفروش در فصل بهار و تابستان.',
+          image: ''
+        },
+        {
+          id: 'p5',
+          code: 'FP-105',
+          title: 'لگ کمرپهن کشی ضدپرز',
+          category: 'لگ',
+          price: 'تماس بگیرید / استعلام عمده',
+          pack: 'پک ۶ عددی • سایزبندی کامل',
+          desc: 'کشی و فرم‌دهنده، بدون دید و زانو انداختن، مناسب ورزش و روزمره.',
+          image: ''
+        },
+        {
+          id: 'p6',
+          code: 'FP-106',
+          title: 'هودی دورس سه‌نخ کلاه‌دار',
+          category: 'هودی',
+          price: 'تماس بگیرید / استعلام عمده',
+          pack: 'پک ۶ عددی • رنگ‌های ترند',
+          desc: 'دورس توکرکی گرم، دوخت تمیز و قواره آزاد.',
+          image: ''
+        }
+      ]
+    };
+
+    let state = loadState();
+    let activeCategory = 'همه';
+    let searchQuery = '';
+    let isAdminLoggedIn = false;
+    let adminTab = 'products';
+    let editingProductId = null;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return structuredClone(DEFAULT_DATA);
+        const parsed = JSON.parse(raw);
+        return {
+          password: parsed.password || DEFAULT_DATA.password,
+          settings: { ...DEFAULT_DATA.settings, ...(parsed.settings || {}) },
+          categories: Array.isArray(parsed.categories) && parsed.categories.length ? parsed.categories : [...DEFAULT_DATA.categories],
+          products: Array.isArray(parsed.products) ? parsed.products : [...DEFAULT_DATA.products]
+        };
+      } catch (e) {
+        return structuredClone(DEFAULT_DATA);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        showToast('حافظه مرورگر پر است؛ لطفاً از عکس‌های کم‌حجم‌تر استفاده کنید.');
+      }
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => t.classList.remove('show'), 3200);
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function renderSettings() {
+      const s = state.settings;
+      const logoSrc = s.logoData || DEFAULT_LOGO_SVG;
+      document.documentElement.style.setProperty('--logo-h', (s.logoHeight || 54) + 'px');
+
+      document.getElementById('headerLogoBox').innerHTML = `<img src="${logoSrc}" alt="لوگوی فراپوش" />`;
+      document.getElementById('footerLogoBox').innerHTML = `<img src="${logoSrc}" alt="لوگوی فراپوش" />`;
+
+      document.getElementById('topSlogan').textContent = s.slogan;
+      document.getElementById('heroTitle').textContent = s.slogan;
+      document.getElementById('heroDesc').textContent = s.heroDesc;
+      document.getElementById('heroBadge').textContent = `✨ ${s.experience} سابقه درخشان در بازار بزرگ تهران`;
+      document.getElementById('statExpVal').textContent = s.experience;
+      document.getElementById('aboutExpBig').textContent = s.experience;
+      document.getElementById('aboutText').textContent = s.aboutText;
+      document.getElementById('cardAddress').textContent = s.address;
+      document.getElementById('footerAddress').textContent = 'تهران، ' + s.address;
+      document.getElementById('cardHours').textContent = s.hours;
+      document.getElementById('footerHours').textContent = s.hours;
+      document.getElementById('topMobile').textContent = s.mobile;
+      document.getElementById('topPhone').textContent = s.phone;
+    }
+
+    function renderCategories() {
+      const container = document.getElementById('categoryPills');
+      const allCats = ['همه', ...state.categories];
+      container.innerHTML = allCats.map(cat => {
+        const isPlaceholder = cat.includes('جای خالی');
+        const activeClass = activeCategory === cat ? 'active' : '';
+        const phClass = isPlaceholder ? 'placeholder-cat' : '';
+        return `<button type="button" class="cat-pill ${activeClass} ${phClass}" onclick="selectCategory('${escapeHtml(cat)}')">${escapeHtml(cat)}</button>`;
+      }).join('');
+    }
+
+    function selectCategory(cat) {
+      activeCategory = cat;
+      renderCategories();
+      renderProducts();
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById('productsGrid');
+      const q = searchQuery.trim().toLowerCase();
+
+      const filtered = state.products.filter(p => {
+        const matchCat = activeCategory === 'همه' || p.category === activeCategory;
+        const matchQ = !q ||
+          (p.title || '').toLowerCase().includes(q) ||
+          (p.code || '').toLowerCase().includes(q) ||
+          (p.category || '').toLowerCase().includes(q) ||
+          (p.desc || '').toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+
+      document.getElementById('productCountText').textContent = `نمایش ${filtered.length} مدل از ${state.products.length} محصول`;
+
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="empty-state">
+          <div style="font-size:28px; margin-bottom:8px;">👗</div>
+          <div style="font-weight:800; color:var(--primary); margin-bottom:6px;">در این دسته‌بندی هنوز مدلی ثبت نشده است</div>
+          <div style="font-size:13px;">از دکمه «⚙️ مدیریت سایت» در بالای صفحه می‌توانید مدل‌های جدید خود را اضافه کنید.</div>
+        </div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => {
+        const imgSrc = p.image || makeSvgPlaceholder(p.category || 'فراپوش');
+        return `
+          <article class="product-card">
+            <div class="product-img-wrap" onclick="openDetail('${p.id}')">
+              <img src="${imgSrc}" alt="${escapeHtml(p.title)}" loading="lazy" />
+              <span class="cat-badge">${escapeHtml(p.category)}</span>
+              ${p.code ? `<span class="code-badge">${escapeHtml(p.code)}</span>` : ''}
+            </div>
+            <div class="product-body">
+              <div class="product-title" onclick="openDetail('${p.id}')">${escapeHtml(p.title)}</div>
+              <div class="product-meta">${escapeHtml(p.pack || 'فروش عمده مستقیم از تولیدی')}</div>
+              <div class="product-price-row">
+                <span class="price-val">${escapeHtml(p.price)}</span>
+              </div>
+              <div class="product-actions">
+                <button type="button" class="btn btn-outline btn-sm" onclick="openDetail('${p.id}')">جزئیات</button>
+                <button type="button" class="btn btn-telegram btn-sm" onclick="orderOnTelegram('${p.id}')">✈️ سفارش تلگرام</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function orderOnTelegram(id) {
+      const p = state.products.find(x => x.id === id);
+      if (!p) return;
+      const text = `سلام، استعلام و سفارش عمده از سایت farapoosh.ir:\nمدل: ${p.title}\nکد محصول: ${p.code || '-'}\nدسته‌بندی: ${p.category}`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast('نام و کد محصول کپی شد! در تلگرام Paste و ارسال کنید.');
+        }).catch(() => {});
+      } else {
+        showToast('در حال انتقال به تلگرام @farapooshi ...');
+      }
+      window.open('https://t.me/' + (state.settings.telegram || 'farapooshi'), '_blank', 'noopener');
+    }
+
+    function openDetail(id) {
+      const p = state.products.find(x => x.id === id);
+      if (!p) return;
+      const imgSrc = p.image || makeSvgPlaceholder(p.category || 'فراپوش');
+      document.getElementById('detailTitle').textContent = p.title;
+      document.getElementById('detailBody').innerHTML = `
+        <div class="detail-grid">
+          <div class="detail-img"><img src="${imgSrc}" alt="${escapeHtml(p.title)}" /></div>
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <span style="background:var(--surface-2); padding:4px 10px; border-radius:999px; font-size:12px; font-weight:700;">دسته: ${escapeHtml(p.category)}</span>
+              ${p.code ? `<span style="background:#111827; color:#fff; padding:4px 10px; border-radius:999px; font-size:12px; font-weight:700;" class="ltr">کد: ${escapeHtml(p.code)}</span>` : ''}
+            </div>
+            <div style="font-size:18px; font-weight:900; color:var(--success);">${escapeHtml(p.price)}</div>
+            <div style="font-size:13.5px; color:var(--primary); font-weight:700;">📦 ${escapeHtml(p.pack || 'فروش عمده')}</div>
+            <p style="font-size:14px; color:var(--muted);">${escapeHtml(p.desc || 'تولید و پخش مستقیم پوشاک زنانه فراپوش (پخش پوشاک فرشاد).')}</p>
+            <div style="display:flex; flex-direction:column; gap:8px; margin-top:8px;">
+              <button type="button" class="btn btn-telegram" onclick="orderOnTelegram('${p.id}')">✈️ سفارش سریع در تلگرام (<span class="ltr">@${escapeHtml(state.settings.telegram)}</span>)</button>
+              <a href="tel:${escapeHtml(state.settings.mobile)}" class="btn btn-primary">📞 تماس مستقیم: <span class="ltr">${escapeHtml(state.settings.mobile)}</span></a>
+              <a href="tel:${escapeHtml(state.settings.phone)}" class="btn btn-outline">☎️ تلفن مغازه: <span class="ltr">${escapeHtml(state.settings.phone)}</span></a>
+            </div>
+          </div>
+        </div>
+      `;
+      openModal('detailModal');
+    }
+
+    function openModal(id) {
+      document.getElementById(id).classList.add('open');
+    }
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+    }
+
+    // Admin Panel
+    document.getElementById('openAdminBtn').addEventListener('click', () => {
+      renderAdmin();
+      openModal('adminModal');
+    });
+
+    function renderAdmin() {
+      const body = document.getElementById('adminBody');
+      if (!isAdminLoggedIn) {
+        body.innerHTML = `
+          <div style="max-width:360px; margin:20px auto; text-align:center;">
+            <div style="font-size:36px; margin-bottom:10px;">🔐</div>
+            <h4 style="margin-bottom:6px;">ورود به پنل مدیریت فراپوش</h4>
+            <p style="font-size:13px; color:var(--muted); margin-bottom:14px;">رمز پیش‌فرض: <strong class="ltr">1234</strong></p>
+            <input type="password" id="adminPassInput" class="form-control" style="width:100%; text-align:center; margin-bottom:12px;" placeholder="رمز عبور را وارد کنید" />
+            <button type="button" class="btn btn-primary" style="width:100%;" onclick="loginAdmin()">ورود به پنل</button>
+          </div>
+        `;
+        setTimeout(() => {
+          const inp = document.getElementById('adminPassInput');
+          if (inp) {
+            inp.focus();
+            inp.addEventListener('keydown', e => { if (e.key === 'Enter') loginAdmin(); });
+          }
+        }, 50);
+        return;
+      }
+
+      body.innerHTML = `
+        <div class="admin-tabs">
+          <button type="button" class="admin-tab ${adminTab==='products'?'active':''}" onclick="switchAdminTab('products')">👗 محصولات (${state.products.length})</button>
+          <button type="button" class="admin-tab ${adminTab==='categories'?'active':''}" onclick="switchAdminTab('categories')">🏷️ دسته‌بندی‌ها (${state.categories.length})</button>
+          <button type="button" class="admin-tab ${adminTab==='settings'?'active':''}" onclick="switchAdminTab('settings')">🖼️ لوگو، شعار و سابقه کار</button>
+          <button type="button" class="admin-tab ${adminTab==='backup'?'active':''}" onclick="switchAdminTab('backup')">💾 پشتیبان‌گیری و رمز</button>
+        </div>
+        <div id="adminTabContent"></div>
+      `;
+
+      if (adminTab === 'products') renderAdminProducts();
+      else if (adminTab === 'categories') renderAdminCategories();
+      else if (adminTab === 'settings') renderAdminSettings();
+      else if (adminTab === 'backup') renderAdminBackup();
+    }
+
+    function loginAdmin() {
+      const val = (document.getElementById('adminPassInput')?.value || '').trim();
+      if (val === state.password) {
+        isAdminLoggedIn = true;
+        renderAdmin();
+        showToast('با موفقیت وارد پنل مدیریت شدید.');
+      } else {
+        showToast('رمز عبور اشتباه است! رمز پیش‌فرض 1234 است.');
+      }
+    }
+
+    function switchAdminTab(tab) {
+      adminTab = tab;
+      editingProductId = null;
+      renderAdmin();
+    }
+
+    function renderAdminProducts() {
+      const wrap = document.getElementById('adminTabContent');
+      const editing = editingProductId ? state.products.find(p => p.id === editingProductId) : null;
+      const catOptions = state.categories.map(c =>
+        `<option value="${escapeHtml(c)}" ${editing && editing.category === c ? 'selected' : ''}>${escapeHtml(c)}</option>`
+      ).join('');
+
+      wrap.innerHTML = `
+        <form id="productForm" onsubmit="saveProduct(event)">
+          <h4 style="margin-bottom:12px;">${editing ? '✏️ ویرایش محصول' : '➕ افزودن مدل جدید'}</h4>
+          <div class="form-grid">
+            <div class="form-group">
+              <label>نام مدل / لباس *</label>
+              <input class="form-control" id="pTitle" required value="${escapeHtml(editing ? editing.title : '')}" placeholder="مثلاً: بافت یقه اسکی زنانه" />
+            </div>
+            <div class="form-group">
+              <label>کد محصول (برای سفارش سریع)</label>
+              <input class="form-control ltr" id="pCode" value="${escapeHtml(editing ? editing.code : 'FP-' + (101 + state.products.length))}" placeholder="FP-107" />
+            </div>
+            <div class="form-group">
+              <label>دسته‌بندی *</label>
+              <select class="form-control" id="pCategory">${catOptions}</select>
+            </div>
+            <div class="form-group">
+              <label>قیمت عمده *</label>
+              <input class="form-control" id="pPrice" required value="${escapeHtml(editing ? editing.price : '')}" placeholder="مثلاً: 245,000 تومان یا تماس بگیرید" />
+            </div>
+            <div class="form-group">
+              <label>تعداد در جین / رنگ‌بندی</label>
+              <input class="form-control" id="pPack" value="${escapeHtml(editing ? editing.pack : '')}" placeholder="مثلاً: جین ۱۲ عددی • ۶ رنگ" />
+            </div>
+            <div class="form-group">
+              <label>عکس محصول (از گالری گوشی یا کامپیوتر)</label>
+              <input type="file" accept="image/*" class="form-control" id="pImageFile" />
+            </div>
+            <div class="form-group full">
+              <label>توضیحات (جنس پارچه، سایزبندی و...)</label>
+              <textarea class="form-control" id="pDesc" rows="2" placeholder="توضیحات کوتاه مدل...">${escapeHtml(editing ? editing.desc : '')}</textarea>
+            </div>
+          </div>
+          <div style="display:flex; gap:8px; margin-top:6px;">
+            <button type="submit" class="btn btn-primary">${editing ? '💾 ذخیره تغییرات' : '➕ ثبت محصول جدید'}</button>
+            ${editing ? `<button type="button" class="btn btn-outline" onclick="cancelEditProduct()">انصراف</button>` : ''}
+          </div>
+        </form>
+
+        <div class="admin-list">
+          <h4 style="margin-top:10px;">لیست محصولات فعلی (${state.products.length})</h4>
+          ${state.products.map(p => `
+            <div class="admin-item">
+              <div class="admin-item-info">
+                <img class="admin-thumb" src="${p.image || makeSvgPlaceholder(p.category)}" alt="" />
+                <div>
+                  <div style="font-weight:800; font-size:14px;">${escapeHtml(p.title)} <span class="ltr" style="font-size:12px; color:var(--muted);">(${escapeHtml(p.code || '-')})</span></div>
+                  <div style="font-size:12.5px; color:var(--muted);">${escapeHtml(p.category)} • ${escapeHtml(p.price)}</div>
+                </div>
+              </div>
+              <div style="display:flex; gap:6px;">
+                <button type="button" class="btn btn-outline btn-sm" onclick="startEditProduct('${p.id}')">ویرایش</button>
+                <button type="button" class="btn btn-danger btn-sm" onclick="deleteProduct('${p.id}')">حذف</button>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function readImageResized(file, maxWidth = 800) {
+      return new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onload = e => {
+          const img = new Image();
+          img.onload = () => {
+            const scale = Math.min(1, maxWidth / img.width);
+            const canvas = document.createElement('canvas');
+            canvas.width = img.width * scale;
+            canvas.height = img.height * scale;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+            resolve(canvas.toDataURL('image/jpeg', 0.8));
+          };
+          img.onerror = () => resolve(e.target.result);
+          img.src = e.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function saveProduct(e) {
+      e.preventDefault();
+      const title = document.getElementById('pTitle').value.trim();
+      const code = document.getElementById('pCode').value.trim();
+      const category = document.getElementById('pCategory').value;
+      const price = document.getElementById('pPrice').value.trim();
+      const pack = document.getElementById('pPack').value.trim();
+      const desc = document.getElementById('pDesc').value.trim();
+      const fileInput = document.getElementById('pImageFile');
+
+      let image = '';
+      if (editingProductId) {
+        const old = state.products.find(x => x.id === editingProductId);
+        image = old ? old.image : '';
+      }
+      if (fileInput.files && fileInput.files[0]) {
+        image = await readImageResized(fileInput.files[0], 720);
+      }
+
+      if (editingProductId) {
+        const idx = state.products.findIndex(x => x.id === editingProductId);
+        if (idx !== -1) {
+          state.products[idx] = { ...state.products[idx], title, code, category, price, pack, desc, image };
+        }
+        editingProductId = null;
+        showToast('محصول با موفقیت ویرایش شد.');
+      } else {
+        state.products.unshift({
+          id: 'p_' + Date.now(),
+          title, code, category, price, pack, desc, image
+        });
+        showToast('مدل جدید به سایت اضافه شد.');
+      }
+
+      saveState();
+      renderProducts();
+      renderAdminProducts();
+    }
+
+    function startEditProduct(id) {
+      editingProductId = id;
+      renderAdminProducts();
+    }
+    function cancelEditProduct() {
+      editingProductId = null;
+      renderAdminProducts();
+    }
+    function deleteProduct(id) {
+      if (!confirm('آیا از حذف این محصول مطمئن هستید؟')) return;
+      state.products = state.products.filter(x => x.id !== id);
+      saveState();
+      renderProducts();
+      renderAdminProducts();
+      showToast('محصول حذف شد.');
+    }
+
+    function renderAdminCategories() {
+      const wrap = document.getElementById('adminTabContent');
+      wrap.innerHTML = `
+        <div style="display:flex; gap:8px; margin-bottom:14px;">
+          <input type="text" id="newCatInput" class="form-control" style="flex:1;" placeholder="نام دسته‌بندی جدید (مثلاً: مانتو، شومیز...)" />
+          <button type="button" class="btn btn-primary" onclick="addCategory()">➕ افزودن</button>
+        </div>
+        <div class="admin-list">
+          ${state.categories.map((cat, idx) => `
+            <div class="admin-item">
+              <input type="text" class="form-control" id="catEdit_${idx}" value="${escapeHtml(cat)}" style="flex:1; min-width:180px;" />
+              <div style="display:flex; gap:6px;">
+                <button type="button" class="btn btn-outline btn-sm" onclick="renameCategory(${idx})">ذخیره نام</button>
+                <button type="button" class="btn btn-danger btn-sm" onclick="deleteCategory(${idx})">حذف</button>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function addCategory() {
+      const val = (document.getElementById('newCatInput').value || '').trim();
+      if (!val) return;
+      if (state.categories.includes(val)) { showToast('این دسته‌بندی از قبل وجود دارد.'); return; }
+      state.categories.push(val);
+      saveState();
+      renderCategories();
+      renderAdminCategories();
+      showToast('دسته‌بندی جدید اضافه شد.');
+    }
+
+    function renameCategory(idx) {
+      const oldName = state.categories[idx];
+      const newName = (document.getElementById('catEdit_' + idx).value || '').trim();
+      if (!newName) return;
+      state.categories[idx] = newName;
+      state.products.forEach(p => { if (p.category === oldName) p.category = newName; });
+      if (activeCategory === oldName) activeCategory = newName;
+      saveState();
+      renderCategories();
+      renderProducts();
+      renderAdminCategories();
+      showToast('نام دسته‌بندی به‌روزرسانی شد.');
+    }
+
+    function deleteCategory(idx) {
+      if (!confirm('این دسته‌بندی حذف شود؟')) return;
+      const removed = state.categories.splice(idx, 1)[0];
+      if (activeCategory === removed) activeCategory = 'همه';
+      saveState();
+      renderCategories();
+      renderProducts();
+      renderAdminCategories();
+      showToast('دسته‌بندی حذف شد.');
+    }
+
+    function renderAdminSettings() {
+      const s = state.settings;
+      const wrap = document.getElementById('adminTabContent');
+      wrap.innerHTML = `
+        <form onsubmit="saveSettingsForm(event)">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>آپلود لوگوی اصلی فراپوش (روی زمینه سفید)</label>
+              <input type="file" accept="image/*" class="form-control" id="sLogoFile" />
+            </div>
+            <div class="form-group">
+              <label>ارتفاع لوگو (پیکسل: 36 تا 90)</label>
+              <input type="number" min="36" max="90" class="form-control ltr" id="sLogoHeight" value="${s.logoHeight || 54}" />
+            </div>
+            <div class="form-group full">
+              <label>شعار اصلی سایت</label>
+              <input class="form-control" id="sSlogan" value="${escapeHtml(s.slogan)}" />
+            </div>
+            <div class="form-group">
+              <label>متن سابقه کار</label>
+              <input class="form-control" id="sExp" value="${escapeHtml(s.experience)}" />
+            </div>
+            <div class="form-group">
+              <label>ساعات کاری</label>
+              <input class="form-control" id="sHours" value="${escapeHtml(s.hours)}" />
+            </div>
+            <div class="form-group full">
+              <label>نشانی فروشگاه</label>
+              <input class="form-control" id="sAddress" value="${escapeHtml(s.address)}" />
+            </div>
+            <div class="form-group full">
+              <label>متن معرفی (درباره ما)</label>
+              <textarea class="form-control" id="sAbout" rows="3">${escapeHtml(s.aboutText)}</textarea>
+            </div>
+          </div>
+          <div style="display:flex; gap:8px; margin-top:8px; flex-wrap:wrap;">
+            <button type="submit" class="btn btn-primary">💾 ذخیره تنظیمات</button>
+            ${s.logoData ? `<button type="button" class="btn btn-outline" onclick="clearCustomLogo()">بازگشت به لوگوی پیش‌فرض</button>` : ''}
+          </div>
+        </form>
+      `;
+    }
+
+    async function saveSettingsForm(e) {
+      e.preventDefault();
+      const logoFile = document.getElementById('sLogoFile');
+      if (logoFile.files && logoFile.files[0]) {
+        const reader = new FileReader();
+        state.settings.logoData = await new Promise(res => {
+          reader.onload = ev => res(ev.target.result);
+          reader.readAsDataURL(logoFile.files[0]);
+        });
+      }
+      state.settings.logoHeight = Number(document.getElementById('sLogoHeight').value) || 54;
+      state.settings.slogan = document.getElementById('sSlogan').value.trim();
+      state.settings.experience = document.getElementById('sExp').value.trim();
+      state.settings.hours = document.getElementById('sHours').value.trim();
+      state.settings.address = document.getElementById('sAddress').value.trim();
+      state.settings.aboutText = document.getElementById('sAbout').value.trim();
+
+      saveState();
+      renderSettings();
+      renderAdminSettings();
+      showToast('تنظیمات و لوگو با موفقیت ذخیره شد.');
+    }
+
+    function clearCustomLogo() {
+      state.settings.logoData = '';
+      saveState();
+      renderSettings();
+      renderAdminSettings();
+      showToast('لوگوی پیش‌فرض فعال شد.');
+    }
+
+    function renderAdminBackup() {
+      const wrap = document.getElementById('adminTabContent');
+      wrap.innerHTML = `
+        <div style="display:flex; flex-direction:column; gap:16px;">
+          <div style="padding:14px; border:1px solid var(--border); border-radius:12px; background:var(--surface);">
+            <h4 style="margin-bottom:6px;">🔐 تغییر رمز ورود پنل مدیریت</h4>
+            <div style="display:flex; gap:8px;">
+              <input type="text" id="newPassInput" class="form-control ltr" placeholder="رمز جدید" style="max-width:220px;" />
+              <button type="button" class="btn btn-primary btn-sm" onclick="changePassword()">تغییر رمز</button>
+            </div>
+          </div>
+
+          <div style="padding:14px; border:1px solid var(--border); border-radius:12px; background:var(--surface);">
+            <h4 style="margin-bottom:6px;">💾 پشتیبان‌گیری و بازیابی (JSON)</h4>
+            <p style="font-size:13px; color:var(--muted); margin-bottom:10px;">از کل محصولات و تنظیمات فایل پشتیبان بگیرید تا در گوشی یا کامپیوتر دیگر هم قابل بازیابی باشد.</p>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn btn-outline btn-sm" onclick="exportBackup()">⬇️ دانلود فایل پشتیبان</button>
+              <label class="btn btn-outline btn-sm" style="cursor:pointer;">
+                ⬆️ بارگذاری فایل پشتیبان
+                <input type="file" accept=".json" style="display:none;" onchange="importBackup(event)" />
+              </label>
+              <button type="button" class="btn btn-danger btn-sm" onclick="resetDefaults()">♻️ بازگشت به حالت اولیه</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function changePassword() {
+      const p = (document.getElementById('newPassInput').value || '').trim();
+      if (p.length < 3) { showToast('رمز جدید حداقل ۳ کاراکتر باشد.'); return; }
+      state.password = p;
+      saveState();
+      showToast('رمز پنل مدیریت تغییر کرد.');
+    }
+
+    function exportBackup() {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'farapoosh-backup.json';
+      a.click();
+      URL.revokeObjectURL(a.href);
+      showToast('فایل پشتیبان دانلود شد.');
+    }
+
+    function importBackup(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        try {
+          const parsed = JSON.parse(ev.target.result);
+          if (!parsed.products || !parsed.categories) throw new Error('invalid');
+          state = parsed;
+          saveState();
+          renderSettings();
+          renderCategories();
+          renderProducts();
+          showToast('اطلاعات پشتیبان با موفقیت بازیابی شد.');
+        } catch {
+          showToast('فایل انتخاب‌شده معتبر نیست.');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function resetDefaults() {
+      if (!confirm('همه تغییرات پاک شده و به حالت پیش‌فرض برگردد؟')) return;
+      localStorage.removeItem(STORAGE_KEY);
+      state = structuredClone(DEFAULT_DATA);
+      activeCategory = 'همه';
+      renderSettings();
+      renderCategories();
+      renderProducts();
+      showToast('سایت به حالت اولیه بازگشت.');
+    }
+
+    // Search & Backdrop close
+    document.getElementById('searchInput').addEventListener('input', e => {
+      searchQuery = e.target.value;
+      renderProducts();
+    });
+    document.querySelectorAll('.modal-backdrop').forEach(el => {
+      el.addEventListener('click', e => {
+        if (e.target === el) el.classList.remove('open');
+      });
+    });
+
+    // Init
+    renderSettings();
+    renderCategories();
+    renderProducts();
+  </script>
+</body>
+</html>

@@ -78,7 +78,7 @@
       color: #cbd5e1;
     }
 
-    /* Header (White background for logo visibility) */
+    /* Header */
     header {
       background: #ffffff;
       border-bottom: 1px solid var(--border);
@@ -170,6 +170,11 @@
       border: none;
       cursor: pointer;
       transition: all 0.2s ease;
+    }
+
+    .btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
     }
 
     .btn-primary {
@@ -502,7 +507,7 @@
       color: var(--muted);
     }
 
-    /* Floating Bar (Bottom fixed compact bar - no overlap!) */
+    /* Floating Bar */
     .floating-bar {
       position: fixed;
       bottom: 12px;
@@ -597,6 +602,38 @@
       font-size: 0.84rem;
       color: #14532d;
       margin-bottom: 10px;
+    }
+
+    .token-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .token-row input {
+      flex: 1;
+      min-width: 180px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid #86efac;
+      font-family: monospace;
+      font-size: 0.85rem;
+      direction: ltr;
+      background: #ffffff;
+    }
+
+    .publish-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .publish-status {
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-top: 8px;
+      color: #166534;
     }
 
     .admin-tabs {
@@ -731,7 +768,7 @@
 </head>
 <body>
 
-  <!-- Embedded Published Data (Auto-updated on Export) -->
+  <!-- Embedded Published Data (Auto-updated on Direct Publish or Export) -->
   <script id="farapoosh-embedded-data" type="application/json">{"publishedAt": 1735140000000, "settings": {"brandName": "فراپوش", "subName": "پخش پوشاک فرشاد", "domain": "farapoosh.ir", "slogan": "فروش مستقیم از تولیدی، با بهترین قیمت بازار تهران", "experience": "بالای ۲۵ سال سابقه درخشان در بازار بزرگ تهران", "heroDesc": "پخش پوشاک فرشاد (فراپوش) عرضه‌کننده مستقیم و بی‌واسطه انواع پوشاک زنانه چهارفصل به صورت عمده برای مغازه‌داران، مزون‌ها و آنلاین‌شاپ‌های سراسر کشور.", "mobile": "09121549751", "phone": "02155585670", "otherPhones": "09120948747 - 09382949415", "telegram": "farapooshi", "instagram": "farapoosh._", "address": "بازار بزرگ تهران، چهارسوق بزرگ، بازار مسگرها، پلاک ۶۴", "hours": "شنبه تا چهارشنبه ساعت ۸ تا ۱۸ | پنج‌شنبه ساعت ۸ تا ۱۶", "logo": ""}, "products": [{"id": "p1", "code": "FR-101", "title": "تاپ نخی یقه گرد اعلا", "category": "تاپ", "price": "145,000", "pack": "جین ۱۲ عددی (رنگ‌بندی کامل)", "desc": "پارچه پنبه سوپر، دوخت تمیز، مناسب فروش چهارفصل و پرفروش مغازه‌ها", "image": ""}, {"id": "p2", "code": "FR-102", "title": "زیرسارافون ریون و نخی قد بلند", "category": "زیرسارافون", "price": "185,000", "pack": "جین ۱۲ عددی (مشکی و رنگی)", "desc": "فری‌سایز تا ۴۶، بدون آبرفت و پرزدهی، تن‌خور عالی", "image": ""}, {"id": "p3", "code": "FR-103", "title": "تونیک مجلسی و روزمره تریکو", "category": "تونیک", "price": "260,000", "pack": "پک ۶ عددی (تک‌رنگ و رنگ‌بندی)", "desc": "پارچه تریکو درجه یک، مناسب استفاده روزمره و مزونی", "image": ""}, {"id": "p4", "code": "FR-104", "title": "ست تاپ و شلوارک نخی خانگی", "category": "تاپ و شلوارک", "price": "240,000", "pack": "جین ۱۲ عددی (۶ رنگ)", "desc": "خنک و لطیف، چاپ ثابت، پرفروش‌ترین مدل فصل", "image": ""}, {"id": "p5", "code": "FR-105", "title": "بافت گپ و یقه اسکی زنانه", "category": "بافت", "price": "310,000", "pack": "پک ۶ عددی (رنگ‌بندی پاییزی)", "desc": "بافت ریز و نرم بدون حساسیت، کشسانی بالا", "image": ""}, {"id": "p6", "code": "FR-106", "title": "تیشرت قواره آزاد (لش) پنبه", "category": "تیشرت", "price": "195,000", "pack": "جین ۱۲ عددی (رنگ‌بندی ترند)", "desc": "تضمین کیفیت پارچه و دوخت، قیمت مستقیم تولیدی", "image": ""}]}</script>
 
   <!-- Toast Notification -->
@@ -845,7 +882,7 @@
 
       <!-- Login Box -->
       <div id="admin-login">
-        <p style="font-size:0.9rem;color:var(--muted);margin-bottom:12px;">برای ویرایش مدل‌ها، تغییر لوگو و دریافت فایل انتشار سایت، رمز مدیریت را وارد کنید (رمز پیش‌فرض: <strong>1234</strong>):</p>
+        <p style="font-size:0.9rem;color:var(--muted);margin-bottom:12px;">برای ویرایش مدل‌ها، تغییر لوگو و انتشار مستقیم تغییرات، رمز مدیریت را وارد کنید (رمز پیش‌فرض: <strong>1234</strong>):</p>
         <div class="form-group" style="margin-bottom:12px;">
           <label for="admin-pass">رمز عبور</label>
           <input type="password" id="admin-pass" placeholder="رمز مدیریت (1234)" onkeydown="if(event.key==='Enter') loginAdmin()" />
@@ -855,13 +892,23 @@
 
       <!-- Dashboard -->
       <div id="admin-dashboard" class="hidden">
-        <!-- EXPORT / PUBLISH BANNER -->
+        <!-- DIRECT GITHUB PUBLISH BANNER -->
         <div class="publish-banner">
-          <h4>📦 انتشار تغییرات برای همه مشتری‌ها</h4>
-          <p>پس از اضافه کردن لوگو یا مدل‌های جدید، روی دکمه زیر بزنید تا فایل جدید <strong>index.html</strong> دانلود شود. سپس همین فایل را در گیت‌هاب جایگزین قبلی کنید تا ظرف ۱ دقیقه همه مشتری‌ها تغییرات را ببینند.</p>
-          <button type="button" class="btn btn-success" style="width:100%;" onclick="exportUpdatedSite()">
-            📥 دانلود فایل به‌روزشده سایت برای انتشار (index.html)
-          </button>
+          <h4>🚀 انتشار مستقیم روی سایت (با یک دکمه)</h4>
+          <p>کلید دسترسی گیت‌هاب (Token) را فقط یک بار در کادر زیر وارد کنید (فقط روی گوشی خودتان ذخیره می‌شود). از این به بعد با زدن دکمه سبز، تغییرات مستقیم برای همه مشتری‌ها منتشر می‌شود:</p>
+          <div class="token-row">
+            <input type="password" id="gh-token-input" placeholder="ghp_... یا github_pat_..." />
+            <button type="button" class="btn btn-outline" onclick="saveGithubToken()">💾 ذخیره کلید</button>
+          </div>
+          <div class="publish-actions">
+            <button type="button" id="direct-publish-btn" class="btn btn-success" style="width:100%;" onclick="publishDirectToGitHub()">
+              🚀 انتشار مستقیم روی سایت (بدون آپلود دستی)
+            </button>
+            <button type="button" class="btn btn-outline" style="width:100%;font-size:0.82rem;" onclick="exportUpdatedSite()">
+              📥 روش جایگزین: دانلود فایل index.html
+            </button>
+          </div>
+          <div id="publish-status" class="publish-status"></div>
         </div>
 
         <div class="admin-tabs">
@@ -973,6 +1020,10 @@
 
   <script>
     const STORAGE_KEY = 'farapoosh_site_state_v2';
+    const TOKEN_STORAGE_KEY = 'farapoosh_gh_token_local_only';
+    const GH_REPO = 'civilfarshad-bit/Farapoosh';
+    const GH_FILE_PATH = 'index.html';
+
     let appState = null;
     let activeCategory = 'همه';
 
@@ -997,7 +1048,7 @@
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
       } catch (e) {
-        showToast('حافظه مرورگر پر است؛ حتماً از دکمه دانلود فایل سایت استفاده کنید.');
+        showToast('حافظه مرورگر پر است؛ همین الان دکمه انتشار مستقیم را بزنید.');
       }
     }
 
@@ -1006,7 +1057,7 @@
       t.textContent = msg;
       t.classList.add('show');
       clearTimeout(window._toastTimer);
-      window._toastTimer = setTimeout(() => t.classList.remove('show'), 3200);
+      window._toastTimer = setTimeout(() => t.classList.remove('show'), 3600);
     }
 
     function renderSettings() {
@@ -1166,9 +1217,27 @@
         document.getElementById('admin-dashboard').classList.remove('hidden');
         populateAdminFields();
         renderAdminProductList();
+        const savedToken = localStorage.getItem(TOKEN_STORAGE_KEY) || '';
+        document.getElementById('gh-token-input').value = savedToken;
+        if (savedToken) {
+          document.getElementById('publish-status').textContent = '✅ کلید گیت‌هاب روی گوشی شما ذخیره است و آماده انتشار مستقیم هستید.';
+        }
       } else {
         showToast('❌ رمز عبور اشتباه است (رمز پیش‌فرض: 1234)');
       }
+    }
+
+    function saveGithubToken() {
+      const token = document.getElementById('gh-token-input').value.trim();
+      if (!token) {
+        localStorage.removeItem(TOKEN_STORAGE_KEY);
+        document.getElementById('publish-status').textContent = 'کلید گیت‌هاب حذف شد.';
+        showToast('کلید گیت‌هاب پاک شد.');
+        return;
+      }
+      localStorage.setItem(TOKEN_STORAGE_KEY, token);
+      document.getElementById('publish-status').textContent = '✅ کلید گیت‌هاب با موفقیت روی گوشی شما ذخیره شد.';
+      showToast('✅ کلید گیت‌هاب ذخیره شد! حالا می‌توانید مستقیم منتشر کنید.');
     }
 
     function switchAdminTab(tab) {
@@ -1225,7 +1294,7 @@
         appState.settings.logo = dataUrl;
         persistLocalState();
         renderSettings();
-        showToast('✅ لوگو ثبت شد! برای نمایش به مشتری‌ها دکمه دانلود فایل سایت را بزنید.');
+        showToast('✅ لوگو ثبت شد! در پایان دکمه «انتشار مستقیم روی سایت» را بزنید.');
       });
     }
 
@@ -1245,7 +1314,7 @@
       appState.settings.hours = document.getElementById('s-hours').value.trim();
       persistLocalState();
       renderSettings();
-      showToast('✅ تنظیمات ذخیره شد! حالا فایل سایت را دانلود و در گیت‌هاب آپلود کنید.');
+      showToast('✅ تنظیمات ذخیره شد! برای نمایش به مشتری‌ها دکمه «انتشار مستقیم» را بزنید.');
     }
 
     function handleProductImageUpload(event) {
@@ -1357,8 +1426,8 @@
       `).join('');
     }
 
-    /* EXPORT SELF-CONTAINED UPDATED index.html */
-    function exportUpdatedSite() {
+    /* BUILD CLEAN SELF-CONTAINED HTML (NEVER INCLUDES TOKEN) */
+    function buildCleanSiteHtml() {
       const now = Date.now();
       const exportPayload = {
         publishedAt: now,
@@ -1372,11 +1441,10 @@
 
       const clone = document.documentElement.cloneNode(true);
 
-      // Update embedded JSON data inside the cloned HTML
       const dataScript = clone.querySelector('#farapoosh-embedded-data');
       dataScript.textContent = JSON.stringify(exportPayload).replace(/</g, '\u003c');
 
-      // Reset UI transient states in the exported file
+      // Reset all sensitive & transient UI states
       const modal = clone.querySelector('#admin-modal');
       if (modal) modal.classList.remove('open');
       const loginBox = clone.querySelector('#admin-login');
@@ -1385,6 +1453,10 @@
       if (dashBox) dashBox.classList.add('hidden');
       const passInput = clone.querySelector('#admin-pass');
       if (passInput) passInput.setAttribute('value', '');
+      const tokenInput = clone.querySelector('#gh-token-input');
+      if (tokenInput) tokenInput.setAttribute('value', '');
+      const pubStatus = clone.querySelector('#publish-status');
+      if (pubStatus) pubStatus.textContent = '';
       const searchInput = clone.querySelector('#search-input');
       if (searchInput) searchInput.setAttribute('value', '');
       const toastEl = clone.querySelector('#toast');
@@ -1399,7 +1471,95 @@
       const adminListEl = clone.querySelector('#admin-product-list');
       if (adminListEl) adminListEl.innerHTML = '';
 
-      const finalHtml = '<!DOCTYPE html>\n' + clone.outerHTML;
+      return '<!DOCTYPE html>\n' + clone.outerHTML;
+    }
+
+    function utf8ToBase64(str) {
+      const bytes = new TextEncoder().encode(str);
+      let binary = '';
+      const chunkSize = 0x8000;
+      for (let i = 0; i < bytes.length; i += chunkSize) {
+        binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunkSize));
+      }
+      return btoa(binary);
+    }
+
+    /* DIRECT PUBLISH TO GITHUB VIA API */
+    async function publishDirectToGitHub() {
+      const inputEl = document.getElementById('gh-token-input');
+      const token = (inputEl.value || localStorage.getItem(TOKEN_STORAGE_KEY) || '').trim();
+      const statusEl = document.getElementById('publish-status');
+      const btn = document.getElementById('direct-publish-btn');
+
+      if (!token) {
+        statusEl.style.color = '#dc2626';
+        statusEl.textContent = '❌ لطفاً ابتدا کلید دسترسی گیت‌هاب (Token) را در کادر بالا وارد کنید.';
+        showToast('ابتدا کلید گیت‌هاب را وارد کنید.');
+        return;
+      }
+
+      localStorage.setItem(TOKEN_STORAGE_KEY, token);
+      btn.disabled = true;
+      btn.textContent = '⏳ در حال ارسال مستقیم به گیت‌هاب...';
+      statusEl.style.color = '#0369a1';
+      statusEl.textContent = 'در حال اتصال به مخزن Farapoosh...';
+
+      const apiUrl = `https://api.github.com/repos/${GH_REPO}/contents/${GH_FILE_PATH}`;
+      const headers = {
+        'Authorization': `Bearer ${token}`,
+        'Accept': 'application/vnd.github+json',
+        'Content-Type': 'application/json'
+      };
+
+      try {
+        // Step 1: Get current file SHA
+        const getRes = await fetch(apiUrl, { headers });
+        if (!getRes.ok) {
+          if (getRes.status === 401 || getRes.status === 403) {
+            throw new Error('کلید گیت‌هاب نامعتبر است یا دسترسی repo ندارد.');
+          }
+          throw new Error('خطا در دریافت اطلاعات فایل از گیت‌هاب (کد ' + getRes.status + ')');
+        }
+        const fileData = await getRes.json();
+        const sha = fileData.sha;
+
+        // Step 2: Build clean HTML and encode to Base64
+        statusEl.textContent = 'در حال بارگذاری تغییرات جدید...';
+        const finalHtml = buildCleanSiteHtml();
+        const base64Content = utf8ToBase64(finalHtml);
+
+        // Step 3: PUT updated index.html to GitHub
+        const putRes = await fetch(apiUrl, {
+          method: 'PUT',
+          headers,
+          body: JSON.stringify({
+            message: 'به‌روزرسانی سایت فراپوش از پنل مدیریت',
+            content: base64Content,
+            sha: sha
+          })
+        });
+
+        if (!putRes.ok) {
+          const errJson = await putRes.json().catch(() => ({}));
+          throw new Error(errJson.message || 'خطا در ذخیره فایل روی گیت‌هاب (کد ' + putRes.status + ')');
+        }
+
+        statusEl.style.color = '#166534';
+        statusEl.textContent = '🎉 با موفقیت منتشر شد! ظرف ۱ دقیقه همه مشتری‌ها تغییرات جدید را می‌بینند.';
+        showToast('🎉 سایت فراپوش با موفقیت به‌روزرسانی شد!');
+      } catch (err) {
+        statusEl.style.color = '#dc2626';
+        statusEl.textContent = '❌ خطا: ' + err.message;
+        showToast('❌ ارسال انجام نشد: ' + err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '🚀 انتشار مستقیم روی سایت (بدون آپلود دستی)';
+      }
+    }
+
+    /* FALLBACK MANUAL EXPORT */
+    function exportUpdatedSite() {
+      const finalHtml = buildCleanSiteHtml();
       const blob = new Blob([finalHtml], { type: 'text/html;charset=utf-8' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
@@ -1409,8 +1569,7 @@
       a.click();
       document.body.removeChild(a);
       setTimeout(() => URL.revokeObjectURL(url), 2000);
-
-      showToast('🎉 فایل index.html دانلود شد! حالا آن را در گیت‌هاب جایگزین قبلی کنید.');
+      showToast('🎉 فایل index.html دانلود شد!');
     }
 
     // Initialize
